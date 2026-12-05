@@ -8,7 +8,7 @@ export function AboutSection() {
       <div className="max-w-7xl mx-auto px-4 sm:px-8 lg:px-12">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-center">
           {/* Texto */}
-          <div className="lg:col-span-5 space-y-6">
+          <div className="reveal-up space-y-6 lg:col-span-5">
             <span className="text-[11px] font-bold tracking-[0.3em] text-neutral-600 uppercase block">
               {about.eyebrow}
             </span>
@@ -35,11 +35,13 @@ export function AboutSection() {
           </div>
 
           {/* Foto */}
-          <div className="lg:col-span-7">
+          <div className="reveal-up reveal-delay-1 lg:col-span-7">
             <div className="relative group overflow-hidden bg-black shadow-2xl border border-black/20">
               <img
                 src={about.image}
                 alt={about.imageAlt}
+                loading="lazy"
+                decoding="async"
                 className="w-full h-[360px] sm:h-[460px] lg:h-[500px] object-cover object-center filter grayscale contrast-125 brightness-95 transform group-hover:scale-105 transition-transform duration-700"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-black/20 pointer-events-none" />

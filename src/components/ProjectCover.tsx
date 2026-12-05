@@ -26,10 +26,11 @@ export function ProjectCover({ title, src, className = '' }: ProjectCoverProps) 
           src={src}
           alt={title}
           loading="lazy"
+          decoding="async"
           referrerPolicy="no-referrer"
           onLoad={() => setLoaded(true)}
           onError={() => setFailed(true)}
-          className={`w-full h-full object-cover ${className}`}
+          className={`h-full w-full object-contain ${className}`}
         />
       </div>
     );

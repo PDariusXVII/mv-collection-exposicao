@@ -167,7 +167,7 @@ export function ProjectViewer({ projectId, listItem, listStatus, docOpen, onOpen
         role="dialog"
         aria-modal="true"
         aria-label={project?.title ?? 'Projeto'}
-        className="bg-[#0f0f0f] text-white border border-neutral-800 w-full max-w-5xl max-h-screen sm:max-h-[92vh] overflow-y-auto shadow-2xl"
+        className="bg-[#0f0f0f] text-white border border-neutral-800 w-full max-w-7xl max-h-screen sm:max-h-[94vh] overflow-y-auto shadow-2xl"
         onClick={(e) => e.stopPropagation()}
       >
         {/* Barra superior */}
@@ -200,10 +200,10 @@ export function ProjectViewer({ projectId, listItem, listStatus, docOpen, onOpen
         )}
 
         {project && (
-          <div className="grid grid-cols-1 lg:grid-cols-5">
+          <div className="grid grid-cols-1 lg:grid-cols-10">
             {/* Galeria: até 5 imagens e 2 vídeos */}
-            <div className="lg:col-span-3 bg-black">
-              <div className="aspect-video bg-neutral-950 flex items-center justify-center overflow-hidden">
+            <div className="bg-black lg:col-span-7">
+              <div className="flex h-[360px] items-center justify-center overflow-hidden bg-neutral-950 sm:h-[520px] lg:h-[min(68vh,760px)]">
                 {current ? (
                   <MediaStage item={current} projectTitle={project.title} index={activeImage} />
                 ) : (
@@ -267,7 +267,7 @@ export function ProjectViewer({ projectId, listItem, listStatus, docOpen, onOpen
             </div>
 
             {/* Informações */}
-            <div className="lg:col-span-2 p-5 sm:p-6 space-y-6">
+            <div className="space-y-6 p-5 sm:p-6 lg:col-span-3">
               {project.description && (
                 <p className="text-sm text-neutral-300 leading-relaxed whitespace-pre-line">{project.description}</p>
               )}
@@ -341,7 +341,7 @@ export function ProjectViewer({ projectId, listItem, listStatus, docOpen, onOpen
 
             {/* Conteúdo do projeto: arquivos e README (vêm do detalhe da API) */}
             {(project.files.length > 0 || project.readme) && (
-              <div className="lg:col-span-5 border-t border-neutral-800 p-5 sm:p-6 grid grid-cols-1 md:grid-cols-2 gap-8">
+              <div className="grid grid-cols-1 gap-8 border-t border-neutral-800 p-5 sm:p-6 md:grid-cols-2 lg:col-span-10">
                 {project.files.length > 0 && (
                   <section>
                     <h3 className="font-oswald text-xs font-bold tracking-[0.2em] uppercase text-neutral-400 mb-3">
@@ -374,7 +374,7 @@ export function ProjectViewer({ projectId, listItem, listStatus, docOpen, onOpen
             )}
 
             {detailStatus === 'loading' && (
-              <p className="lg:col-span-5 px-6 pb-5 text-[11px] tracking-wider text-neutral-500">Carregando detalhes…</p>
+              <p className="px-6 pb-5 text-[11px] tracking-wider text-neutral-500 lg:col-span-10">Carregando detalhes…</p>
             )}
           </div>
         )}

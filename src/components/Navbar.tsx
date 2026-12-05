@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Menu, X } from 'lucide-react';
 import { SITE } from '../config/site';
 
@@ -10,6 +10,13 @@ const NAV_LINKS = [
 
 export function Navbar() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+
+  useEffect(() => {
+    if (!mobileMenuOpen) return;
+    const closeOnEscape = (event: KeyboardEvent) => event.key === 'Escape' && setMobileMenuOpen(false);
+    window.addEventListener('keydown', closeOnEscape);
+    return () => window.removeEventListener('keydown', closeOnEscape);
+  }, [mobileMenuOpen]);
 
   return (
     <header
@@ -32,8 +39,8 @@ export function Navbar() {
           <button
             id="mobile-menu-toggle-btn"
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-            className="p-2 text-neutral-800 hover:text-black focus:outline-none"
-            aria-label="Abrir menu de navegação"
+            className="rounded-sm p-2 text-neutral-800 transition hover:bg-black/5 hover:text-black"
+            aria-label={mobileMenuOpen ? 'Fechar menu de navegação' : 'Abrir menu de navegação'}
             aria-expanded={mobileMenuOpen}
           >
             {mobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
@@ -53,7 +60,9 @@ export function Navbar() {
       </div>
 
       {mobileMenuOpen && (
-        <div className="lg:hidden border-t border-black/10 bg-[#f3f0ea] px-6 py-4 space-y-3">
+        <div className="reveal-up border-t border-black/10 bg-[#f3f0ea] px-6 py-4 shadow-lg lg:hidden">
+          <p className="mb-3 text-[9px] font-bold uppercase tracking-[0.28em] text-neutral-500">Navegação</p>
+          <div className="space-y-3">
           {NAV_LINKS.map((link) => (
             <a
               key={link.label}
@@ -64,6 +73,7 @@ export function Navbar() {
               {link.label}
             </a>
           ))}
+          </div>
         </div>
       )}
     </header>

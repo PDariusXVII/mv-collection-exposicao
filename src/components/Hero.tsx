@@ -25,7 +25,7 @@ export function Hero({ count }: HeroProps) {
 
       <div className="max-w-7xl mx-auto px-4 sm:px-8 lg:px-12 relative z-20 min-h-[560px] sm:min-h-[640px] lg:min-h-[700px] flex flex-col justify-between w-full">
         {/* Lema */}
-        <div className="relative z-20 max-w-xs pt-2">
+        <div className="reveal-up relative z-20 max-w-xs pt-2">
           <div className="text-[11px] sm:text-[13px] font-bold tracking-[0.2em] text-white leading-relaxed uppercase drop-shadow-[0_2px_4px_rgba(0,0,0,0.8)]">
             {SITE.hero.motto.map((line) => (
               <p key={line}>{line}</p>
@@ -36,13 +36,17 @@ export function Hero({ count }: HeroProps) {
 
         {/* Título gigante */}
         <div className="absolute inset-0 flex items-center justify-center pointer-events-none z-10 px-4">
-          <span className="font-cinzel text-[11vw] sm:text-[12vw] lg:text-[10.5vw] font-black tracking-[0.06em] text-white/90 leading-none text-center select-none drop-shadow-[0_10px_35px_rgba(0,0,0,0.7)] transform -translate-y-2 sm:-translate-y-6 uppercase">
+          <span className="reveal-up reveal-delay-1 font-cinzel text-[11vw] sm:text-[12vw] lg:text-[10.5vw] font-black tracking-[0.06em] text-white/90 leading-none text-center select-none drop-shadow-[0_10px_35px_rgba(0,0,0,0.7)] transform -translate-y-2 sm:-translate-y-6 uppercase">
             {SITE.name}
           </span>
         </div>
 
         {/* Selo inferior: quantidade de projetos */}
-        <div className="relative z-30 flex items-end justify-end pt-72 sm:pt-40">
+        <div className="reveal-up reveal-delay-2 relative z-30 flex items-end justify-between gap-5 pt-72 sm:pt-40">
+          <a href="#sobre" className="hidden items-center gap-3 text-[10px] font-bold uppercase tracking-[0.22em] text-white/70 transition hover:text-white sm:inline-flex">
+            <span className="h-8 w-px bg-white/60" />
+            Explorar exposição
+          </a>
           {count !== undefined && (
             <div className="text-right bg-black/40 backdrop-blur-sm p-3 border border-white/10 rounded-sm">
               <p className="text-[10px] sm:text-[11px] font-bold tracking-[0.28em] text-neutral-200 uppercase">
@@ -53,6 +57,11 @@ export function Hero({ count }: HeroProps) {
             </div>
           )}
         </div>
+
+        <a href="#sobre" aria-label="Rolar para a seção sobre" className="absolute bottom-3 left-1/2 z-30 flex -translate-x-1/2 flex-col items-center gap-2 text-white/60 transition hover:text-white">
+          <span className="text-[9px] font-bold uppercase tracking-[0.25em]">Scroll</span>
+          <span className="h-8 w-px bg-white/60" />
+        </a>
       </div>
     </section>
   );
