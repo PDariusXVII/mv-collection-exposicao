@@ -1,5 +1,124 @@
 [
   {
+    "id": "mv-concurso",
+    "title": "MV CONCURSO",
+    "description": "Plataforma de estudos para concursos policiais com conteúdo teórico organizado, mapas mentais, videoaulas e acompanhamento de progresso. Interface responsiva, acessível e com tema claro ou escuro para estudar no celular ou no computador.",
+    "category": "Aplicativo",
+    "tags": [
+      "Android",
+      "Concursos",
+      "Estudos",
+      "Videoaulas",
+      "Mapas mentais"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/88MVCODEUP9/Materia-Policias/main/play_store_512.png",
+    "images": [
+      "https://raw.githubusercontent.com/88MVCODEUP9/Materia-Policias/main/capa/Captura%20de%20tela%20de%202026-12-08%2015-04-27.png",
+      "https://raw.githubusercontent.com/88MVCODEUP9/Materia-Policias/main/capa/Captura%20de%20tela%20de%202026-12-08%2015-04-47.png",
+      "https://raw.githubusercontent.com/88MVCODEUP9/Materia-Policias/main/capa/Captura%20de%20tela%20de%202026-12-08%2015-04-57.png"
+    ],
+    "videos": [],
+    "docUrl": "",
+    "zipUrl": "",
+    "version": "1.0.0",
+    "updatedAt": "2026-12-08T18:06:49Z",
+    "files": [],
+    "links": [
+      {
+        "label": "Baixar app",
+        "url": "https://drive.google.com/file/d/1R63JpDFjNZ0mMzQYq0rQyrxqEFGxbQPn/view?usp=drive_link"
+      },
+      {
+        "label": "Abrir versão web",
+        "url": "https://88mvcodeup9.github.io/Materia-Policias/"
+      },
+      {
+        "label": "Repositório GitHub",
+        "url": "https://github.com/88MVCODEUP9/Materia-Policias"
+      }
+    ]
+  },
+  {
+    "id": "mv-biblioteca",
+    "title": "MV BIBLIOTECA",
+    "description": "Biblioteca digital para abrir livros em PDF e EPUB e organizar sua estante em coleções. Pesquise títulos, navegue por categorias e leia diretamente no navegador, com uma interface limpa e confortável no celular e no computador.",
+    "category": "Aplicativo",
+    "tags": [
+      "Android",
+      "Leitura",
+      "PDF",
+      "EPUB",
+      "Biblioteca"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/88MVCODEUP9/MV-Biblioteca/main/play_store_512.png",
+    "images": [
+      "https://raw.githubusercontent.com/88MVCODEUP9/MV-Biblioteca/main/Capa/Captura%20de%20tela%20de%202026-12-08%2014-57-35.png",
+      "https://raw.githubusercontent.com/88MVCODEUP9/MV-Biblioteca/main/Capa/Captura%20de%20tela%20de%202026-12-08%2014-57-40.png",
+      "https://raw.githubusercontent.com/88MVCODEUP9/MV-Biblioteca/main/Capa/Captura%20de%20tela%20de%202026-12-08%2014-57-52.png",
+      "https://raw.githubusercontent.com/88MVCODEUP9/MV-Biblioteca/main/Capa/Captura%20de%20tela%20de%202026-12-08%2014-58-13.png"
+    ],
+    "videos": [],
+    "docUrl": "",
+    "zipUrl": "",
+    "version": "1.0.0",
+    "updatedAt": "2026-12-08T18:00:50Z",
+    "files": [],
+    "links": [
+      {
+        "label": "Baixar app",
+        "url": "https://drive.google.com/file/d/1660uHp7VFognu-I_NyxDG512A2rz_Szx/view?usp=drive_link"
+      },
+      {
+        "label": "Abrir versão web",
+        "url": "https://88mvcodeup9.github.io/MV-Biblioteca/"
+      },
+      {
+        "label": "Repositório GitHub",
+        "url": "https://github.com/88MVCODEUP9/MV-Biblioteca"
+      }
+    ]
+  },
+  {
+    "id": "mv-note",
+    "title": "MV NOTE",
+    "description": "Caderno digital para escrever, desenhar e organizar ideias em um só lugar. Crie folhas com papel azul, liso ou quadriculado, use caneta, marca-texto, formas e zoom de precisão, e exporte suas anotações em PNG, JPG ou PDF — com uma experiência pensada para toque, disponível no navegador e instalável como app.",
+    "category": "Aplicativo",
+    "tags": [
+      "Android",
+      "Anotações",
+      "Desenho",
+      "Estudos",
+      "PWA"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/88MVCODEUP9/MV-Note/main/icon-512-maskable.png",
+    "images": [
+      "https://raw.githubusercontent.com/88MVCODEUP9/MV-Note/main/docs/imagens/mv-note-biblioteca.png",
+      "https://raw.githubusercontent.com/88MVCODEUP9/MV-Note/main/docs/imagens/mv-note-editor.png",
+      "https://raw.githubusercontent.com/88MVCODEUP9/MV-Note/main/docs/imagens/mv-note-ferramentas.png",
+      "https://raw.githubusercontent.com/88MVCODEUP9/MV-Note/main/docs/imagens/mv-note-configuracoes.png"
+    ],
+    "videos": [],
+    "docUrl": "",
+    "zipUrl": "",
+    "version": "1.0.0",
+    "updatedAt": "2026-12-05T22:15:37Z",
+    "files": [],
+    "links": [
+      {
+        "label": "Baixar app",
+        "url": "https://drive.google.com/file/d/1Evzj_H7Ss7B-1n2QtSX_wG4t3UEPKe0s/view?usp=drive_link"
+      },
+      {
+        "label": "Abrir versão web",
+        "url": "https://88mvcodeup9.github.io/MV-Note/"
+      },
+      {
+        "label": "Repositório GitHub",
+        "url": "https://github.com/88MVCODEUP9/MV-Note"
+      }
+    ]
+  },
+  {
     "id": "mv-mapa-mental",
     "title": "MV MAPA-MENTAL",
     "description": "Um aplicativo Android para organizar ideias, estudos e projetos em mapas mentais visuais. Crie conexões, estruture pensamentos e transforme conteúdos complexos em uma visão clara e fácil de explorar.",
@@ -30,6 +149,10 @@
       {
         "label": "Imagens do projeto",
         "url": "https://github.com/88MVCODEUP9/MV-Mapa-mental/tree/main/Capa"
+      },
+      {
+        "label": "Repositório GitHub",
+        "url": "https://github.com/88MVCODEUP9/MV-Mapa-mental"
       }
     ]
   },
@@ -44,7 +167,7 @@
       "Produtividade",
       "Open Source"
     ],
-    "coverUrl": "https://raw.githubusercontent.com/88MVCODEUP9/MV-Anotacoes/main/icons/icon-192.png",
+    "coverUrl": "https://github.com/88MVCODEUP9/MV-Anotacoes/blob/main/icons/icon-512.png?raw=true",
     "images": [
       "https://raw.githubusercontent.com/88MVCODEUP9/MV-Anotacoes/main/icons/icon-192.png",
       "https://raw.githubusercontent.com/88MVCODEUP9/MV-Anotacoes/main/CAPA/Captura%20de%20tela%20de%202026-12-07%2023-02-25.png",
@@ -65,6 +188,10 @@
       {
         "label": "Imagens do projeto",
         "url": "https://github.com/88MVCODEUP9/MV-Anotacoes/tree/main/CAPA"
+      },
+      {
+        "label": "Repositório GitHub",
+        "url": "https://github.com/88MVCODEUP9/MV-Anotacoes"
       }
     ]
   }

@@ -4,10 +4,13 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "dev": "node ./node_modules/vite/bin/vite.js --port=3000 --host=0.0.0.0",
+    "dev": "bash scripts/dev.sh",
+    "dev:restart": "bash scripts/dev.sh --restart",
+    "dev:stop": "bash scripts/dev.sh --stop",
     "build": "node ./node_modules/vite/bin/vite.js build",
     "preview": "node ./node_modules/vite/bin/vite.js preview",
-    "lint": "node ./node_modules/typescript/bin/tsc --noEmit"
+    "lint": "node ./node_modules/typescript/bin/tsc --noEmit",
+    "install:deps": "bash scripts/install-deps.sh"
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.3.3",
