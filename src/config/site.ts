@@ -13,9 +13,7 @@ export const MAX_VIDEOS = 2;
  */
 export const CATEGORIES = [
   { key: 'programa', label: 'Programa', plural: 'Programas' },
-  { key: 'site', label: 'Site', plural: 'Sites' },
   { key: 'aplicativo', label: 'Aplicativo', plural: 'Aplicativos' },
-  { key: 'site-e-aplicativo', label: 'Site e Aplicativo', plural: 'Site e Aplicativo' },
 ] as const;
 
 /** Todos os textos fixos do site ficam aqui: edite à vontade. */
