@@ -32,5 +32,40 @@
         "url": "https://github.com/88MVCODEUP9/MV-Mapa-mental/tree/main/Capa"
       }
     ]
+  },
+  {
+    "id": "mv-anotacoes",
+    "title": "MV ANOTAÇÕES",
+    "description": "Um aplicativo Android para criar, organizar e encontrar anotações com rapidez. Registre ideias, listas e lembretes em uma interface simples e objetiva, feita para manter tudo à mão.",
+    "category": "Aplicativo",
+    "tags": [
+      "Android",
+      "Anotações",
+      "Produtividade",
+      "Open Source"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/88MVCODEUP9/MV-Anotacoes/main/icons/icon-192.png",
+    "images": [
+      "https://raw.githubusercontent.com/88MVCODEUP9/MV-Anotacoes/main/icons/icon-192.png",
+      "https://raw.githubusercontent.com/88MVCODEUP9/MV-Anotacoes/main/CAPA/Captura%20de%20tela%20de%202026-12-07%2023-02-25.png",
+      "https://raw.githubusercontent.com/88MVCODEUP9/MV-Anotacoes/main/CAPA/Captura%20de%20tela%20de%202026-12-07%2023-02-32.png",
+      "https://raw.githubusercontent.com/88MVCODEUP9/MV-Anotacoes/main/CAPA/Captura%20de%20tela%20de%202026-12-07%2023-02-39.png",
+      "https://raw.githubusercontent.com/88MVCODEUP9/MV-Anotacoes/main/CAPA/Captura%20de%20tela%20de%202026-12-07%2023-02-44.png"
+    ],
+    "videos": [],
+    "docUrl": "",
+    "zipUrl": "",
+    "version": "1.0.0",
+    "files": [],
+    "links": [
+      {
+        "label": "Baixar app",
+        "url": "https://drive.google.com/file/d/19wAdHRv9KNdNllNQXkKbnDvo92S3kavq/view?usp=drive_link"
+      },
+      {
+        "label": "Imagens do projeto",
+        "url": "https://github.com/88MVCODEUP9/MV-Anotacoes/tree/main/CAPA"
+      }
+    ]
   }
 ]
