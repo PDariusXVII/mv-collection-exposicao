@@ -194,5 +194,46 @@
         "url": "https://github.com/88MVCODEUP9/MV-Anotacoes"
       }
     ]
+  },
+  {
+    "id": "mv-clipboard-linux",
+    "title": "MV CLIPBOARD LINUX",
+    "description": "Histórico da área de transferência para Linux, no estilo do Super + V do Windows 11. Guarde textos e imagens copiados, fixe os itens importantes, exclua ou limpe o histórico e cole um item com um clique. Funciona em X11 e Wayland, com atalho global configurável, inicialização automática junto com a sessão e instalação de ponta a ponta em um único comando.",
+    "category": "Programa",
+    "tags": [
+      "Linux",
+      "Área de transferência",
+      "X11",
+      "Wayland",
+      "GNOME",
+      "Open Source"
+    ],
+    "coverUrl": "https://github.com/88MVCODEUP9/MV-Clipboard-Linux/blob/main/assets/icons/icon-512.png?raw=true",
+    "images": [
+      "https://github.com/88MVCODEUP9/MV-Clipboard-Linux/blob/main/assets/icons/icon-512.png?raw=true",
+      "https://raw.githubusercontent.com/88MVCODEUP9/MV-Clipboard-Linux/main/CAPA/Captura%20de%20tela%20de%202026-12-08%2015-42-12.png",
+      "https://raw.githubusercontent.com/88MVCODEUP9/MV-Clipboard-Linux/main/CAPA/Captura%20de%20tela%20de%202026-12-08%2015-42-18.png",
+      "https://raw.githubusercontent.com/88MVCODEUP9/MV-Clipboard-Linux/main/CAPA/Captura%20de%20tela%20de%202026-12-08%2015-42-41.png"
+    ],
+    "videos": [],
+    "docUrl": "",
+    "zipUrl": "https://github.com/88MVCODEUP9/MV-Clipboard-Linux/archive/refs/heads/main.zip",
+    "version": "1.0.0",
+    "updatedAt": "2026-12-15T00:00:00Z",
+    "files": [],
+    "links": [
+      {
+        "label": "Baixar programa",
+        "url": "https://github.com/88MVCODEUP9/MV-Clipboard-Linux/archive/refs/heads/main.zip"
+      },
+      {
+        "label": "Capturas de tela",
+        "url": "https://github.com/88MVCODEUP9/MV-Clipboard-Linux#capturas-de-tela"
+      },
+      {
+        "label": "Repositório GitHub",
+        "url": "https://github.com/88MVCODEUP9/MV-Clipboard-Linux"
+      }
+    ]
   }
 ]
