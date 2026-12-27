@@ -1,4 +1,41 @@
 [
+  
+{
+  "id": "mv-musica",
+  "title": "MV MÚSICA",
+  "description": "Aplicativo de reprodução e gerenciamento de músicas, com interface moderna, busca de músicas, downloads e organização da biblioteca musical. Desenvolvido para oferecer uma experiência prática e intuitiva, permitindo baixar, armazenar e ouvir músicas diretamente no dispositivo.",
+  "category": "Aplicativo",
+  "tags": [
+    "Android",
+    "Música",
+    "Player de Música",
+    "Downloads",
+    "Biblioteca Musical"
+  ],
+  "coverUrl": "https://raw.githubusercontent.com/88MVCODEUP9/MV-Musica/main/play_store_512.png",
+  "images": [
+    "https://raw.githubusercontent.com/88MVCODEUP9/MV-Musica/main/capa/Captura%20de%20tela%201.png",
+    "https://raw.githubusercontent.com/88MVCODEUP9/MV-Musica/main/capa/Captura%20de%20tela%202.png",
+    "https://raw.githubusercontent.com/88MVCODEUP9/MV-Musica/main/capa/Captura%20de%20tela%203.png"
+  ],
+  "videos": [],
+  "docUrl": "",
+  "zipUrl": "",
+  "version": "3.0.2",
+  "updatedAt": "2026-12-26T00:00:00Z",
+  "files": [],
+  "links": [
+    {
+      "label": "Baixar app",
+      "url": "https://drive.google.com/file/d/1C_E6Rugg0jL3varQQ7T3pSSz1eeeOutK/view?usp=drivesdk"
+    },
+    {
+      "label": "Repositório GitHub",
+      "url": "https://github.com/88MVCODEUP9/MV-Musica"
+    }
+  ]
+},
+  
   {
     "id": "mv-concurso",
     "title": "MV CONCURSO",
