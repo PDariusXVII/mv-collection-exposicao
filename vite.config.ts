@@ -7,6 +7,9 @@ export default defineConfig(() => {
   return {
     // caminhos relativos: funciona em GitHub Pages (inclusive em subpasta)
     base: './',
+    // Tudo que está em data/ vai para a raiz do site: é de lá que o
+    // projects.json (os cards) é carregado, no "dev" e no "build".
+    publicDir: 'data',
     plugins: [react(), tailwindcss()],
     resolve: {
       alias: {
