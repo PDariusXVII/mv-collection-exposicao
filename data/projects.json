@@ -278,5 +278,53 @@
         "url": "https://github.com/88MVCODEUP9/MV-Clipboard-Linux"
       }
     ]
+  },
+  {
+    "id": "mv-git",
+    "title": "MV GIT",
+    "description": "Aplicativo de desktop para Linux (Python/Tkinter) que simplifica o envio de pastas para o GitHub em poucos cliques, sem precisar decorar comandos. Oferece fluxo guiado por etapas, login pelo navegador via GitHub CLI (gh), criação automática de repositório, envio para a raiz ou para pastas específicas, tratamento automático de arquivos grandes com Git LFS, filtro de pastas pesadas e arquivos sensíveis e integração com o menu de aplicativos e o botão direito do Nautilus/Nemo.",
+    "category": "Programa",
+    "tags": [
+      "Linux",
+      "Git",
+      "GitHub",
+      "Python",
+      "Tkinter",
+      "Open Source"
+    ],
+    "coverUrl": "https://raw.githubusercontent.com/88MVCODEUP9/MV-Git/main/codigo-fonte/icones/mv-git-512.png",
+    "images": [
+      "https://raw.githubusercontent.com/88MVCODEUP9/MV-Git/main/codigo-fonte/tela-principal.png",
+      "https://raw.githubusercontent.com/88MVCODEUP9/MV-Git/main/codigo-fonte/icones/mv-git-512.png",
+      "https://raw.githubusercontent.com/88MVCODEUP9/MV-Git/main/codigo-fonte/icones/mv-git-256.png"
+    ],
+    "videos": [],
+    "docUrl": "https://github.com/88MVCODEUP9/MV-Git#readme",
+    "zipUrl": "https://github.com/88MVCODEUP9/MV-Git/archive/refs/heads/main.zip",
+    "version": "3.1.0",
+    "updatedAt": "2026-12-30T18:01:59Z",
+    "files": [],
+    "links": [
+      {
+        "label": "Baixar pacote .deb",
+        "url": "https://github.com/88MVCODEUP9/MV-Git/raw/main/mv-git_3.1.0_all.deb"
+      },
+      {
+        "label": "Baixar executável Linux",
+        "url": "https://github.com/88MVCODEUP9/MV-Git/raw/main/MV-Git"
+      },
+      {
+        "label": "Baixar código-fonte (.zip)",
+        "url": "https://github.com/88MVCODEUP9/MV-Git/archive/refs/heads/main.zip"
+      },
+      {
+        "label": "Documentação (README)",
+        "url": "https://github.com/88MVCODEUP9/MV-Git#readme"
+      },
+      {
+        "label": "Repositório GitHub",
+        "url": "https://github.com/88MVCODEUP9/MV-Git"
+      }
+    ]
   }
 ]
